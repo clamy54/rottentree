@@ -15,9 +15,9 @@ Loaded at run time, from the directory of the executable first.
 |---|---|---|---|
 | OpenLDAP client libraries (libldap, liblber) | 2.6.12 | OpenLDAP Public License 2.8 | `OpenLDAP-Public-License-2.8.txt` |
 | Cyrus SASL (libsasl2) | 2.1.28 | BSD with attribution | `Cyrus-SASL-BSD-Attribution.txt` |
-| OpenSSL (libssl, libcrypto) | 3.6.4 | Apache License 2.0 | `OpenSSL-Apache-2.0.txt` |
+| OpenSSL (libssl, libcrypto) | 3.6.5 | Apache License 2.0 | `OpenSSL-Apache-2.0.txt` |
 | libsodium | 1.0.22 | ISC | `libsodium-ISC.txt` |
-| SQLite | 3.53.4 | Public domain | `SQLite-Public-Domain.txt` |
+| SQLite | 3.54.1 | Public domain | `SQLite-Public-Domain.txt` |
 | Argon2 reference implementation (libargon2) | 20190702 | CC0 1.0 or Apache License 2.0 | `Argon2-CC0-or-Apache-2.0.txt` |
 
 **Windows**: the DLLs are the x86-64 builds of the MSYS2 project
